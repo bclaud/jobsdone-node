@@ -1,0 +1,14 @@
+{
+  "generatorName": "typescript",
+  "inputSpec": "../../server/openapi.json",
+  "output": "./src/generated",
+  "additionalProperties": {
+    "modelPropertyNaming": "camelCase",
+    "enumPropertyNaming": "PascalCase",
+    "useSingleRequestParameter": true,
+    "npmName": "jobsdone-sdk",
+    "npmVersion": "0.1.0",
+    "supportsES6": true,
+    "moduleName": "JobsDoneSDK"
+  }
+}
